@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtisanMinds - Creative Vanguard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #030107;
+        }
+        h1 { font-family: 'Space Grotesk', sans-serif; }
+
+        .art-cell {
+            min-height: 220px;
+        }
+
+        /* Smooth slow-motion zoom for art cells */
+        .art-cell:hover .art-img {
+            transform: scale(1.06);
+            filter: brightness(1.15) saturate(110%);
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col justify-between p-4 md:p-6 overflow-hidden relative">
+
+    <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-indigo-600/10 blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-[-10%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-fuchsia-600/10 blur-[120px] pointer-events-none"></div>
+
+    <header class="w-full max-w-7xl mx-auto flex items-center justify-between z-10 py-3 px-2 sm:px-0">
+        <div class="text-xs font-black tracking-widest bg-gradient-to-r from-indigo-400 to-fuchsia-400 bg-clip-text text-transparent">ARTISANMINDS</div>
+    </header>
+
+    <main class="w-full max-w-7xl mx-auto flex-1 flex flex-col items-center justify-center gap-8 z-10 px-2 sm:px-4">
+        
+        <div class="text-center max-w-3xl">
+            <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-3 py-1 rounded-full text-[10px] uppercase tracking-widest text-indigo-300 mb-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-fuchsia-400 animate-ping"></span> Global Creative Convergence
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-none mb-4">
+                Never Create In <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-fuchsia-400 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(168,85,247,0.2)]">Isolation</span> Again.
+            </h1>
+            
+            <p class="text-slate-400 text-xs md:text-sm max-w-lg mx-auto mb-6 leading-relaxed">
+                The high-fidelity launchpad where modern visionaries exhibit, sync, and redefine the global cultural landscape.
+            </p>
+            
+            <div class="relative inline-block group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-fuchsia-500 rounded-lg blur opacity-60 group-hover:opacity-100 transition duration-300"></div>
+                <a href = "RoleChoosing.html">
+                    <button class="relative px-8 py-3 bg-[#090514] hover:bg-black/80 text-white font-bold tracking-wider text-xs uppercase rounded-lg border border-white/10 transition duration-200 flex items-center gap-2">
+                        Get Started <span class="text-fuchsia-400 group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </button>
+                </a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 w-full">
+            
+            <div class="art-cell relative rounded-xl overflow-hidden border border-white/5 group cursor-pointer shadow-lg min-h-[220px]">
+                <div class="art-img absolute inset-0 bg-cover bg-center transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&q=80&w=600');"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                <div class="absolute bottom-4 left-4">
+                    <div class="text-[10px] font-bold tracking-widest text-indigo-400 uppercase">Movement</div>
+                    <h3 class="text-base font-bold text-white tracking-wide">Kinetic Expression</h3>
+                </div>
+            </div>
+
+            <div class="art-cell relative rounded-xl overflow-hidden border border-white/5 group cursor-pointer shadow-lg">
+                <div class="art-img absolute inset-0 bg-cover bg-center transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=600');"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                <div class="absolute bottom-4 left-4">
+                    <div class="text-[10px] font-bold tracking-widest text-fuchsia-400 uppercase">Acoustic</div>
+                    <h3 class="text-base font-bold text-white tracking-wide">Vocal Symphony</h3>
+                </div>
+            </div>
+
+            <div class="art-cell relative rounded-xl overflow-hidden border border-white/5 group cursor-pointer shadow-lg">
+                <div class="art-img absolute inset-0 bg-cover bg-center transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&q=80&w=600');"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                <div class="absolute bottom-4 left-4">
+                    <div class="text-[10px] font-bold tracking-widest text-purple-400 uppercase">Visual Art</div>
+                    <h3 class="text-base font-bold text-white tracking-wide">Fine Canvas</h3>
+                </div>
+            </div>
+
+            <div class="art-cell relative rounded-xl overflow-hidden border border-white/5 group cursor-pointer shadow-lg">
+                <div class="art-img absolute inset-0 bg-cover bg-center transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=600');"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                <div class="absolute bottom-4 left-4">
+                    <div class="text-[10px] font-bold tracking-widest text-pink-400 uppercase">Couture</div>
+                    <h3 class="text-base font-bold text-white tracking-wide">Fashion Architecture</h3>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="w-full text-center text-[9px] tracking-widest text-slate-600 py-3">
+        &copy; 2026 ARTISANMINDS SYSTEM. ALL RIGHTS RESERVED.
+    </footer>
+
+</body>
+</html>
